@@ -1,4 +1,9 @@
 # Next
+
+v7.2.1
+- fix pathname not loaded when running without bundler
+
+v7.2.0
 - support minitest 6.1
 
 # v7.1.1
