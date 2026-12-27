@@ -6,7 +6,7 @@ module Maxitest
       raise ArgumentError, "Only :if option is supported" if (kwargs.keys | [:if]) != [:if]
 
       # allow user to for example mark test only pending on CI with `if: ENV["CI"]`
-      return yield if kwargs.fetch(:if, true) == false
+      return yield unless kwargs.fetch(:if, true)
 
       begin
         yield # execute test

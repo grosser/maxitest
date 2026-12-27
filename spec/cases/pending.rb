@@ -52,6 +52,12 @@ describe 2 do
     end
   end
 
+  it "can disable pending with an unset environment variable" do
+    pending "Not skipping", if: ENV["MAXITEST_UNSET"] do
+      _(2).must_equal 2
+    end
+  end
+
   it "can enable pending" do
     pending "skipping conditionally", if: true do
       raise "Oh noes"

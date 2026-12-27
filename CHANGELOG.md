@@ -1,4 +1,5 @@
 # Next
+- fix `pending` with `if: nil`, for example an unset `ENV["CI"]`, being treated like `if: true`
 
 v7.2.1
 - fix pathname not loaded when running without bundler
