@@ -1,4 +1,7 @@
-# Next
+## Next
+
+## v7.3.0
+- ruby 4.1
 
 ## v7.2.1
 - fix pathname not loaded when running without bundler
