@@ -1,4 +1,4 @@
 # frozen_string_literal: true
 module Maxitest
-  VERSION = "7.3.0"
+  VERSION = "7.4.0"
 end
