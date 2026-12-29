@@ -1,4 +1,5 @@
 ## Next
+- add `fit`, `fdescribe` and `fcontext` to focus examples and groups
 
 ## v7.4.0
 - fix `pending` with `if: nil`, for example an unset `ENV["CI"]`, being treated like `if: true`

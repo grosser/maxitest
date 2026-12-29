@@ -18,6 +18,10 @@ describe Maxitest do
     run_cmd("ruby spec/cases/plain.rb").should include "\n2 runs, 2 assertions"
   end
 
+  it "runs only focused examples and groups, including nested groups" do
+    run_cmd("ruby spec/cases/focus.rb").should include "4 runs, 4 assertions, 0 failures, 0 errors, 0 skips"
+  end
+
   it "supports context" do
     run_cmd("ruby spec/cases/context.rb").should include "\n2 runs, 2 assertions"
   end

@@ -21,6 +21,8 @@ Features
  - `pending { assert false }` is skip when it fails, but fails when it passes
  - implicit subject via `require 'maxitest/implicit_subject'`
  - `xit` to skip test (also does not call setup or teardown)
+ - `fit`, `fdescribe` and `fcontext` to run only marked examples and groups, including nested groups.
+   Remove the `f` prefixes to run the full suite again.
  - `with_env` to change environment variables during test run
  - `capture_stdout` and `capture_stderr` to capture stdout or stderr but not both (like `capture_io` does)
  - `require 'maxitest/timeout'` to make hanging tests fail after `Maxitest.timeout` seconds

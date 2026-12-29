@@ -10,6 +10,7 @@ require "maxitest/hook_all"
 require "maxitest/pending"
 require "maxitest/helpers"
 require "maxitest/xit"
+require "maxitest/focus"
 require "maxitest/static_class_order"
 require "maxitest/shorted_backtrace"
 
