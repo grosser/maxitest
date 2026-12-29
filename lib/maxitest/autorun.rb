@@ -25,7 +25,7 @@ Minitest.extensions << Maxitest::VerboseBacktrace::MinitestPlugin
 require "maxitest/line"
 Minitest.extensions << Maxitest::Line::MinitestPlugin
 
-Minitest::Spec::DSL.send(:alias_method, :context, :describe)
+Minitest::Spec::DSL.send(:define_method, :context) { |*args, &block| describe(*args, &block) }
 
 class << Minitest::Test
   alias order_dependent! i_suck_and_my_tests_are_order_dependent!

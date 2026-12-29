@@ -10,6 +10,8 @@ begin
   # twice because bump only replaces the first match, but lockfiles have the version in specs and CHECKSUMS
   # next gem update should fix it
   Bump.replace_in_default = Dir["gemfiles/**.lock"] * 2
+  # update changelog on bump
+  Bump.changelog = true
 rescue LoadError
   # not available in gemfiles/
 end

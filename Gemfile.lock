@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    maxitest (7.2.1)
+    maxitest (7.3.0)
       minitest (>= 6.0.0, < 6.2.0)
 
 GEM
@@ -76,7 +76,7 @@ GEM
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
     ruby-progressbar (1.13.0)
-    stringio (3.1.6)
+    stringio (3.2.3)
     unicode-display_width (3.2.0)
       unicode-emoji (~> 4.1)
     unicode-emoji (4.2.0)
@@ -95,4 +95,4 @@ DEPENDENCIES
   rubocop-rake
 
 BUNDLED WITH
-  4.0.3
+  4.1.4
