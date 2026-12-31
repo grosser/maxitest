@@ -19,7 +19,16 @@ describe Maxitest do
   end
 
   it "runs only focused examples and groups, including nested groups" do
-    run_cmd("ruby spec/cases/focus.rb").should include "4 runs, 4 assertions, 0 failures, 0 errors, 0 skips"
+    output = run_cmd("ruby spec/cases/focus.rb -v")
+    ran = output.scan(/^(\S.*?)#test_\d+_(.*?) = /).map { |group, name| "#{group}: #{name}" }
+    ran.sort.should == [
+      "ordinary group: selected",
+      "ordinary group::selected context: included",
+      "selected group: included",
+      "selected group: included with fit",
+      "selected group::nested: included"
+    ]
+    output.should include "5 runs, 5 assertions, 0 failures, 0 errors, 0 skips"
   end
 
   it "supports context" do

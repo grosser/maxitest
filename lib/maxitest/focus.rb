@@ -9,6 +9,11 @@ module Maxitest
       @groups ||= []
     end
 
+    # true once any fit, fdescribe or fcontext was declared, so tools can skip partial test runs
+    def self.active?
+      examples.any? || groups.any?
+    end
+
     module Examples
       def fit(...)
         name = it(...)
@@ -31,7 +36,7 @@ module Maxitest
 
     module Filter
       def runnable_methods
-        return super if Focus.examples.empty? && Focus.groups.empty?
+        return super unless Focus.active?
         return super if Focus.groups.any? { |group| self <= group }
 
         super & Focus.examples.fetch(self, [])

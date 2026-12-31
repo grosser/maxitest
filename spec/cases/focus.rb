@@ -16,6 +16,7 @@ end
 
 fdescribe "selected group" do
   it("included") { assert true }
+  fit("included with fit") { assert true }
 
   describe "nested" do
     it("included") { assert true }
