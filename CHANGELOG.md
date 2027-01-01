@@ -1,4 +1,5 @@
 ## Next
+## v7.5.0
 - add `fit`, `fdescribe` and `fcontext` to focus examples and groups
 
 ## v7.4.0
